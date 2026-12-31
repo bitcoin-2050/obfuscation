@@ -1,0 +1,6 @@
+bitcoin2050-obfuscation
+Copyright 2026 Mounir R'Quiba
+
+A file of seven bytes, and two bytes under each of two keys, in src/tests.rs come from
+Bitcoin Core (commit f0de87f, version 32.1), Copyright (c) 2009-2026 The Bitcoin Core
+developers, under the MIT license. They are no part of the library.
