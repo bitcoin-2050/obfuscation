@@ -1,5 +1,7 @@
 # bitcoin2050-obfuscation
 
+[![tests](https://github.com/bitcoin-2050/obfuscation/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/bitcoin-2050/obfuscation/actions/workflows/tests.yml) [![crates.io](https://img.shields.io/crates/v/bitcoin2050-obfuscation)](https://crates.io/crates/bitcoin2050-obfuscation) [![docs.rs](https://img.shields.io/docsrs/bitcoin2050-obfuscation)](https://docs.rs/bitcoin2050-obfuscation) [![license](https://img.shields.io/badge/license-Apache--2.0-blue)](https://github.com/bitcoin-2050/obfuscation/blob/main/LICENSE)
+
 ![bitcoin2050-obfuscation masks a file sent by a stranger before it is written, so that the signature of a virus is not there to be found, and reads it back.](https://bitcoin2050.org/pictures/obfuscation/cover.svg)
 
 An upload, an attachment or a log holds bytes chosen by strangers. The signature of a virus can be among them, and an antivirus then removes your file. This crate writes such files masked, so that the signature is not there to be found, and reads them back. Bitcoin nodes do it to their block files since version 28.0, in 2024: it [reads those too](#read-the-block-files-of-a-node).
